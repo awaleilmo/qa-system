@@ -1,0 +1,10 @@
+.venv
+venv
+__pycache__
+.env
+dist
+node_modules
+.DS_Store
+.idea
+.vscode
+.agent
